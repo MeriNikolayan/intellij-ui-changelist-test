@@ -21,6 +21,10 @@ The main test is in `ChangelistUiTest.kt`:
 - Verifies the checkbox is checked.
 - Clicks OK to save the setting.
 
+Note:
+The test uses the keyboard shortcut (Cmd + , on macOS) to open the Settings dialog for reliability and speed, rather than clicking the Settings button in the UI. This approach is less prone to UI changes and works consistently across IDE versions.
+
+
 ## Getting Started
 
 ### Prerequisites
